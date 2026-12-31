@@ -1,0 +1,26 @@
+# 敏感凭证 —— 绝不提交
+serper.key
+serper.key.sample
+.gw_cred
+
+# 历史备份
+agent_v*_backup.py
+agent_v*_prev_backup.py
+agent_v*_reasoning_backup.py
+
+# 本地调试/模拟器/日志
+local_bench.py
+local_sim_bench.py
+*.log
+*.jsonl
+trace*.json
+历史真题库.json
+node_monitor.log
+节点监测.py
+
+# 本地 bat 脚本（跑分入口，非 agent 核心）
+*.bat
+
+# Python 缓存
+__pycache__/
+*.pyc
